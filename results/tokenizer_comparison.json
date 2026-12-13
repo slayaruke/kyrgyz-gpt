@@ -1,0 +1,74 @@
+[
+ {
+  "tokenizer": "ours ky-BPE 16k",
+  "vocab": 16384,
+  "tokens_per_word": 1.95,
+  "bytes_per_token": 7.38,
+  "chars_per_token": 4.13,
+  "sample_tokens": 12
+ },
+ {
+  "tokenizer": "ours ky-BPE 8k",
+  "vocab": 8192,
+  "tokens_per_word": 2.17,
+  "bytes_per_token": 6.64,
+  "chars_per_token": 3.71,
+  "sample_tokens": 12
+ },
+ {
+  "tokenizer": "XGLM (multilingual)",
+  "vocab": 256008,
+  "tokens_per_word": 2.59,
+  "bytes_per_token": 5.56,
+  "chars_per_token": 3.11,
+  "sample_tokens": 21
+ },
+ {
+  "tokenizer": "GPT-4o (o200k_base)",
+  "vocab": 200019,
+  "tokens_per_word": 2.86,
+  "bytes_per_token": 5.03,
+  "chars_per_token": 2.81,
+  "sample_tokens": 20
+ },
+ {
+  "tokenizer": "ruGPT-3.5",
+  "vocab": 50257,
+  "tokens_per_word": 3.95,
+  "bytes_per_token": 3.64,
+  "chars_per_token": 2.04,
+  "sample_tokens": 29
+ },
+ {
+  "tokenizer": "Qwen2.5",
+  "vocab": 151665,
+  "tokens_per_word": 4.56,
+  "bytes_per_token": 3.16,
+  "chars_per_token": 1.77,
+  "sample_tokens": 40
+ },
+ {
+  "tokenizer": "Mistral-7B",
+  "vocab": 32000,
+  "tokens_per_word": 4.77,
+  "bytes_per_token": 3.02,
+  "chars_per_token": 1.69,
+  "sample_tokens": 42
+ },
+ {
+  "tokenizer": "GPT-4 (cl100k_base)",
+  "vocab": 100277,
+  "tokens_per_word": 5.43,
+  "bytes_per_token": 2.65,
+  "chars_per_token": 1.48,
+  "sample_tokens": 44
+ },
+ {
+  "tokenizer": "GPT-2",
+  "vocab": 50257,
+  "tokens_per_word": 8.8,
+  "bytes_per_token": 1.64,
+  "chars_per_token": 0.91,
+  "sample_tokens": 77
+ }
+]

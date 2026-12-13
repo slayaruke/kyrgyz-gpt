@@ -1,0 +1,54 @@
+params: 10.7M (non-embedding)  device=cpu  tokens/step=6144
+step      1  loss 9.749  val   0.0 min
+step     25  loss 9.263  val   1.0 min
+step     50  loss 8.195  val   2.6 min
+step     75  loss 7.494  val   4.9 min
+step    100  loss 7.030  val 6.850  8.2 min
+step    125  loss 6.656  val   12.2 min
+step    150  loss 6.350  val   15.5 min
+step    175  loss 6.204  val   19.0 min
+step    200  loss 6.114  val 6.003  22.4 min
+step    225  loss 5.919  val   25.2 min
+step    250  loss 5.731  val   26.4 min
+step    275  loss 5.620  val   27.6 min
+step    300  loss 5.592  val 5.495  28.6 min
+step    325  loss 5.402  val   29.9 min
+step    350  loss 5.382  val   31.4 min
+step    375  loss 5.223  val   34.6 min
+step    400  loss 5.168  val 5.228  37.9 min
+step    425  loss 5.176  val   41.9 min
+step    450  loss 5.099  val   45.5 min
+step    475  loss 5.064  val   49.1 min
+step    500  loss 5.039  val 5.092  52.6 min
+step    525  loss 4.872  val   56.7 min
+step    550  loss 4.953  val   60.4 min
+step    575  loss 4.906  val   64.1 min
+step    600  loss 4.821  val 4.808  67.7 min
+step    625  loss 4.740  val   69.8 min
+step    650  loss 4.725  val   72.4 min
+step    675  loss 4.629  val   74.7 min
+step    700  loss 4.722  val 4.824  77.1 min
+step    725  loss 4.647  val   80.3 min
+step    750  loss 4.608  val   81.6 min
+step    775  loss 4.535  val   82.9 min
+step    800  loss 4.562  val 4.696  85.4 min
+step    825  loss 4.564  val   88.5 min
+step    850  loss 4.512  val   91.2 min
+step    875  loss 4.461  val   93.7 min
+step    900  loss 4.508  val 4.554  96.4 min
+step    925  loss 4.480  val   97.7 min
+step    950  loss 4.403  val   98.7 min
+step    975  loss 4.413  val   99.8 min
+step   1000  loss 4.360  val 4.515  100.9 min
+step   1025  loss 4.357  val   102.3 min
+step   1050  loss 4.375  val   103.4 min
+step   1075  loss 4.394  val   104.5 min
+step   1100  loss 4.379  val 4.415  105.6 min
+step   1125  loss 4.332  val   107.1 min
+step   1150  loss 4.255  val   108.2 min
+step   1175  loss 4.255  val   109.4 min
+step   1200  loss 4.305  val 4.330  110.5 min
+step   1225  loss 4.272  val   112.0 min
+step   1250  loss 4.342  val   113.2 min
+step   1275  loss 4.285  val   114.4 min
+done. best val loss 4.3295321583747866
