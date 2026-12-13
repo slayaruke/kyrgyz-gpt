@@ -1,6 +1,6 @@
 # Scaling up on a free GPU (Kaggle / Colab)
 
-The CPU run in this repo trains a 10.7M model. The same code trains an ~85M GPT-2-small-sized model on a T4 in ~2 hours:
+The CPU run in this repo trains a 10.7M model. The same code trains a ~30M model with mixed precision on a T4 in about an hour:
 
 ```bash
 git clone https://github.com/slayaruke/kyrgyz-gpt && cd kyrgyz-gpt
@@ -8,7 +8,7 @@ pip install -r requirements.txt
 python prepare_corpus.py            # downloads Kyrgyz Wikipedia from Hugging Face, cleans, splits
 python train_tokenizer.py 16384
 python prepare_data.py
-python train.py --preset gpu --steps 6000      # 32x4x512 = 65k tokens/step  ->  ~400M tokens
+python train.py --preset gpu --steps 2500      # 32x2x512 = 32k tokens/step  ->  ~80M tokens, ~4 epochs
 python sample.py --prompt "Бишкек шаары" --n 3
 ```
 

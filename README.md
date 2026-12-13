@@ -84,11 +84,11 @@ python sample.py --prompt "Бишкек шаары" --n 3
 
 ### Scaling up (free Kaggle / Colab GPU)
 
-The same scripts train a GPT-2-small-sized model (12 layers, d=768, ~85M params, context 512) on a T4 in
-about two hours — see [`train_gpu.ipynb.md`](train_gpu.ipynb.md):
+The same scripts train a ~30M-param model (8 layers, d=512, context 512, mixed precision) on a T4 in
+about an hour — sized to the 20M-token corpus so it does not just memorise Wikipedia — see [`train_gpu.ipynb.md`](train_gpu.ipynb.md):
 
 ```bash
-python train.py --preset gpu --steps 6000      # ≈ 400M tokens, 20 epochs of Wikipedia
+python train.py --preset gpu --steps 2500      # ≈ 80M tokens, 4 epochs, ~1 h on a T4
 ```
 
 Next steps from there: add web text (OSCAR / CulturaX `ky`), try 32k vocab, and compare against fine-tuning
