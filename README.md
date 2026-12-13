@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.gif" width="860"></p>
+
 # 🇰🇬 kyrgyz-gpt — a language model for Kyrgyz, from scratch
 
 **Corpus → own tokenizer → GPT trained from random init → text generation. Every piece written by hand,
